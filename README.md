@@ -23,7 +23,7 @@ A simple, clickable terminal app built with Python Textual for learning and dril
 ## Requirements
 
 - Python 3.10+
-- `pip install textual chess`
+- `pip install -r requirements.txt` (Textual and python-chess)
 
 ## Run
 
